@@ -20,4 +20,4 @@ _Sat, Jan 5_
 ## UI Engineering
 _Mon, Jan 7 to Fri, Jan 11_
 * elastic search
-* grafit boards
+* grafana boards
